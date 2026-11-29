@@ -2,9 +2,9 @@ import type { LayoutTemplate } from './layout-template.ts';
 import { Template } from './template.ts';
 
 type ArticleValues = {
-  articleTitle: string;
+  title: string;
   publishedDate: string;
-  articleBody: string;
+  body: string;
   urlPath: string;
   thumbnailPath: string;
 };
@@ -21,7 +21,7 @@ export class ArticleTemplate extends Template<ArticleValues> {
   render(values: ArticleValues): string {
     const { urlPath, thumbnailPath, ...content } = values;
     return this.#layoutTemplate.render({
-      title: content.articleTitle,
+      title: content.title,
       body: this.replacePlaceholders(content, this.text),
       openGraph: { type: 'article', urlPath, thumbnailPath },
     });

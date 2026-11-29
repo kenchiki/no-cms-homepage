@@ -17,9 +17,9 @@ export class ArticlePage extends Page {
   protected render(): string {
     const { title, publishedDate, urlPath, thumbnailPath } = this.#articleMarkdown;
     return this.#template.render({
-      articleTitle: title,
+      title,
       publishedDate,
-      articleBody: this.#articleMarkdown.render(),
+      body: this.#articleMarkdown.render(),
       urlPath,
       thumbnailPath,
     });
