@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>パスキーについてのメモ | FUU BLOG.</title>
+  <meta property="og:type" content="article">
+<meta property="og:title" content="パスキーについてのメモ">
+<meta property="og:url" content="https://fuuuchan.com/articles/2026-01-26-passkey.html">
+<meta property="og:image" content="https://fuuuchan.com/assets/images/site/no_image.png">
+  <link rel="icon" href="/assets/images/site/favicon.ico">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <header class="header">
+    <p class="header__logo"><a href="/index.html"><img src="/assets/images/site/logo.png" width="360" height="50" alt="FUU BLOG."></a></p>
+    <nav aria-label="サイト内">
+      <ul class="header__nav">
+        <li><a href="/index.html">ホーム</a></li>
+        <li><a href="/pages/profile.html">プロフィール</a></li>
+        <li><a href="/archive.html">過去全ての記事</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <article>
+  <header class="title">
+    <p class="title__date">公開日 <time datetime="2026-01-26">2026-01-26</time></p>
+    <h1 class="title__h1"><span>パスキーについてのメモ</span></h1>
+  </header>
+  <div class="wysiwyg">
+    <p>パスキーは「デバイスに保存するタイプ※fido u2f」と「セキュリティキー内部に保存するタイプ※fido 2」がある。
+どちらのタイプもクレデンシャル（秘密鍵）が保存される。
+他の認証手段を残していない場合、デバイスが変わってしまうとそのデバイスのパスキーが使えないから他の手段を用意しておかないと詰む可能性がある。</p>
+<h2>詰むパターン</h2>
+<ul>
+<li>同期なし（ローカル限定の場合）<ul>
+<li>GoogleパスワードマネージャーがGoogleアカウントに紐づいていて、デバイス保存型のパスキーがアカウント経由で他デバイスに復元されるケースもあるので、この場合だと詰まない</li>
+</ul>
+</li>
+<li>他の認証手段なし（アプリによる２段階認証やSMSなどと併用しない）</li>
+<li>バックアップコードのような救済処置をしていない</li>
+</ul>
+<p>「セキュリティキー内部に保存するタイプ」は、デバイスが変わったとしても認証が可能で、GithubやGoogleで試した限りだとパスワード入力や２段階認証も飛ばしてログインすることができる。</p>
+<p>「デバイスに保存するタイプ」と「セキュリティキー内部に保存するタイプ」はクレデンシャル（秘密鍵）を使ってサービスにログインするので同格のセキュリティレベルとして扱われて、サービス側が２段階相当以上と扱うため２段階認証を飛ばせることも多い。</p>
+<h2>補足(パスキー2つ以上用意する必要があるか)</h2>
+<p>サービスがパスキーだけでログインできる状態になってるかどうかで詰むかが決まるので、必ず詰むとも限らない。
+yubikeyなどをログインの補助的な役割として使うだけなら1つだけでもOKという認識です。</p>
+  </div>
+</article>
+  </main>
+</body>
+</html>

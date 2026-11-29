@@ -57,7 +57,11 @@ VS Codeのタスク「Check Types」を実行。
 公開日はファイル名から取得。
 生成先は`docs/articles/`。
 トップページには最新10件、アーカイブには全記事を年別に表示。
-サムネイルは、記事の先頭に `<!-- thumbnail: /assets/images/content/sample.png -->` のように指定する。OGP画像にも使う。
+サムネイルは、記事の先頭に下記のように指定する。OGP画像にも使う。
+
+```
+<!-- thumbnail: /assets/images/content/sample.png -->
+```
 
 ### 固定ページ
 
