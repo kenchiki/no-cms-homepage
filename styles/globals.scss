@@ -77,6 +77,11 @@ html {
     padding-left: 0;
     list-style: none;
 
+    @include mixins.sp {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 30px;
+    }
+
     img {
       width: 100%;
       vertical-align: top;
