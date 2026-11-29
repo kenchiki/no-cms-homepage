@@ -3,7 +3,7 @@ import type { ArticleMarkdown } from './article-markdown.ts';
 import type { ChangeTracker } from './change-tracker.ts';
 
 export class ArticleMarkdownList implements ChangeTracker {
-  static readonly #latestLimit = 10;
+  static readonly #latestLimit = 12;
 
   readonly articles: readonly ArticleMarkdown[];
   #previousPaths: readonly string[];
