@@ -85,9 +85,14 @@
 }
 
 .catch {
-  padding: 180px 30px 180px 30px;
+  padding: 180px 30px;
   text-align: center;
   box-sizing: border-box;
+
+  @include mixins.sp {
+    padding-block: 80px;
+  }
+
   img {
     max-width: 490px;
     width: 100%;

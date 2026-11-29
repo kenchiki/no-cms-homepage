@@ -219,9 +219,14 @@ html {
   }
 }
 .catch {
-  padding: 180px 30px 180px 30px;
+  padding: 180px 30px;
   text-align: center;
   box-sizing: border-box;
+}
+@media screen and (max-width: 768px) {
+  .catch {
+    padding-block: 80px;
+  }
 }
 .catch img {
   max-width: 490px;
