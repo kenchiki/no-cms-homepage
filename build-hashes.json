@@ -2,7 +2,7 @@
   "templates/index.html": "41769c0edd35a6a9adc9ffef141c97b122c1c3fdbef130b98f5bd2e95bc89faa",
   "templates/archive.html": "dd3dae12c4403d741478478f8944fb3058dd2d55d7f9b8f3ba2ec1c4076c710e",
   "templates/article.html": "413e7863a29bb4d6ae460ff826bada920c652aa5c5ae03a1f71c5a3a82eb26db",
-  "templates/layout.html": "03a7831bb624f510deb4b5c724551386a7a54bae30f56c7896c13f4b98e90c66",
+  "templates/layout.html": "b53c88d9bb723b37abfc4a848445f34d103823cff5f1332912337a9b0119db63",
   "articles/2026-04-28-tekito.md": "ee352596069d550a1369d32aca226f6e22d569d31e8d2f9ae8908d755f6841d5",
   "articles/2026-04-21-bunsho.md": "14697404a2afc407807e05bdfdaa6b490e4094c1c37709ad17107167dff2b32a",
   "articles/2026-04-19-bukkyo.md": "829a3f08258cdcc1fafa9f748d69b3775a576f060c70cc59a30a4ce8949a992b",
@@ -11,5 +11,6 @@
   "articles/2026-01-26-passkey.md": "7e1794e294e682d805dfe4a2297a89e8a99c323b671b3a2cfeba3c9a900c1336",
   "articles/2023-12-27-serverless.md": "a69986fd4145a1d130c716061027a2dfba7c59680ca195fec261ce665c962db9",
   "articles/2023-12-09-cdk.md": "7ad14eb2362aa3fa612b15431f8292b6aeea6a4161e57ce45e699e438e8ef4b1",
+  "pages/gallary.html": "3b131313512c304c2bdd4bafd74e15f9b530810031e7f21d9e11af8487354920",
   "pages/profile.html": "6494647e259ab8ae71f901ae9505f525ef00ddd00b5ba3b629d6b4bcf90fbfb6"
 }

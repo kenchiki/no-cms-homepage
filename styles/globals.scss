@@ -70,31 +70,16 @@ html {
     }
   }
 
-  .gallery {
-    ul {
-      padding-left: 0px;
-      list-style: none;
-      display: flex;
-      flex-flow: row wrap;
+  .gallery ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px;
+    padding-left: 0;
+    list-style: none;
 
-      & > * {
-        flex-shrink: 0;
-        width: calc((100% - 40px) / 2);
-        margin-left: 40px;
-        margin-top: 40px;
-        padding: 0;
-      }
-      & > *:nth-child(-n+2) {
-        margin-top: 0;
-      }
-      & > *:nth-child(2n+1) {
-        margin-left: 0;
-      }
-
-      img {
-        width: 100%;
-        vertical-align: top;
-      }
+    img {
+      width: 100%;
+      vertical-align: top;
     }
   }
 
@@ -166,9 +151,3 @@ html {
     }
   }
 }
-
-.preview {
-  overflow-y: scroll;
-  height: 900px;
-}
-
