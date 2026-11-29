@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ホームページを静的に作成する仕組みを作りました | FUU BLOG.</title>
+  <meta property="og:type" content="article">
+<meta property="og:title" content="ホームページを静的に作成する仕組みを作りました">
+<meta property="og:url" content="https://fuuuchan.com/articles/2026-11-29-no-cms-homepage.html">
+<meta property="og:image" content="https://fuuuchan.com/assets/images/content/homepage.jpg">
+  <link rel="icon" href="/assets/images/site/favicon.ico">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <header class="header">
+    <p class="header__logo"><a href="/index.html"><img src="/assets/images/site/logo.png" width="360" height="50" alt="FUU BLOG."></a></p>
+    <nav aria-label="サイト内">
+      <ul class="header__nav">
+        <li><a href="/index.html">ホーム</a></li>
+        <li><a href="/pages/profile.html">プロフィール</a></li>
+        <li><a href="/pages/gallary.html">描いた絵</a></li>
+        <li><a href="/archive.html">過去全ての記事</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <article>
+  <header class="title">
+    <p class="title__date">公開日 <time datetime="2026-11-29">2026-11-29</time></p>
+    <h1 class="title__h1"><span>ホームページを静的に作成する仕組みを作りました</span></h1>
+  </header>
+  <div class="wysiwyg">
+    <!-- thumbnail: /assets/images/content/homepage.jpg --><p>以前書いた<a href="https://fuuuchan.com/articles/2023-12-09-cdk.html">個人ブログの仕組みをAWSのサーバーレスのサービスで再構築してみました</a>で結構ちゃんとしたホームページ管理の仕組みを作ったのですが、今回、完全に作り直しました。</p>
+<p>Nextjsなども入れて張り切って作ったのですが、ライブラリのバージョンがすぐに古くなったりメンテナンスに手間がかかるので出来る限り手をかけずに10年くらい壊れずに使い続けられるをコンセプトにローカルだけでホームページを管理する仕組み目指しました。</p>
+<p>よく考えると家でしかブログを書かないので、HTMLを生成してホームページに反映する方がセキュリティ的にも良いなと思い、管理画面を取っ払ってMovableTypeみたいにHTMLを生成してデプロイする方式に切り替えました。</p>
+<p>個人的にマークダウンで書くのが好きなので、マークダウンからHTMLを生成できる仕組みにしました。この記事もマークダウンで書いています。</p>
+<p><img src="../assets/images/content/vscode-task.jpg" alt="vscode-task"></p>
+<p>VS Codeを仕事で使用していて、個人開発でもVS Codeなので、タスクコマンドからHTMLをビルドできるようにしています。マークダウンが増えてきたら重くなるのできちんと差分ビルドにも対応済みです。</p>
+<p>ローカルでブログを書きたい理由はもう一つあって、Typoraというマークダウンソフトが好きで、これを使って書きたい理由があります。</p>
+<p><img src="../assets/images/content/typora.jpg" alt="typora"></p>
+<p>ホスティングにはGitHub Pagesを使っているので、かかる費用がドメイン代くらいなのもとても気に入っています。静的ページにしたので阿部寛のホームページみたいに表示も早くて、とても気に入っています。</p>
+<p>結構自由度も高くて、過去に描いた絵も載せられるようになりました。この仕組みを使って、作ったソフトとかも載せていきたいなぁ。</p>
+<p><img src="../assets/images/content/homepage.jpg" alt="typora"></p>
+<p>手前味噌なのですが、トップページやアーカイブページにもサムネイル表示できるように対応しました。この機能のおかげでリンク一覧しかないけど賑やかなトップページになったのでとても満足です。</p>
+<p>今後もちょくちょく、機能を追加して色々遊びたいなと思います。</p>
+  </div>
+</article>
+  </main>
+</body>
+</html>
