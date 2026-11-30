@@ -143,7 +143,7 @@ main > :is(h1, h2) {
 
   @include mixins.sp {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 40px;
+    gap: 30px;
   }
 
   &__date, &__title {
