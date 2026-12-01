@@ -2,7 +2,7 @@ import type { ArticleMarkdown } from '../article-markdown.ts';
 import { escapeHtml } from '../html.ts';
 
 export function renderArticles(articles: readonly ArticleMarkdown[]): string {
-  if (articles.length === 0) return '<p>記事はまだありません。</p>';
+  if (articles.length === 0) return '<p class="posts-empty">記事はまだありません。</p>';
   return `<ul class="posts">\n${articles.map(renderCard).join('\n')}\n</ul>`;
 }
 

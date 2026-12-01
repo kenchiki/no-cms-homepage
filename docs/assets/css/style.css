@@ -44,102 +44,15 @@ html {
     font-size: 1.8rem;
   }
 }
-.wysiwyg {
-  margin-top: 50px;
-}
-
-:where(.wysiwyg, main) {
+main {
   font-size: 1.6rem;
   line-height: 3.5rem;
   overflow-wrap: anywhere;
 }
 @media screen and (max-width: 768px) {
-  :where(.wysiwyg, main) {
+  main {
     font-size: 1.8rem;
   }
-}
-:where(.wysiwyg, main) ul {
-  padding-left: 20px;
-  list-style: disc;
-  margin-top: 2rem;
-}
-:where(.wysiwyg, main) ul ul {
-  margin-top: 0rem;
-}
-:where(.wysiwyg, main) .gallery ul {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 40px;
-  padding-left: 0;
-  list-style: none;
-}
-@media screen and (max-width: 768px) {
-  :where(.wysiwyg, main) .gallery ul {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 30px;
-  }
-}
-:where(.wysiwyg, main) .gallery ul img {
-  width: 100%;
-  vertical-align: top;
-}
-:where(.wysiwyg, main) ol {
-  padding-left: 50px;
-  list-style: decimal;
-  margin-top: 2rem;
-}
-:where(.wysiwyg, main) p {
-  margin-top: 2rem;
-}
-:where(.wysiwyg, main) p img {
-  max-width: 100%;
-  height: auto;
-}
-:where(.wysiwyg, main) a {
-  text-decoration: underline;
-}
-:where(.wysiwyg, main) table {
-  border-collapse: collapse;
-  border: 1px solid #cccccc;
-  margin-top: 2rem;
-}
-:where(.wysiwyg, main) table th, :where(.wysiwyg, main) table td {
-  border-collapse: collapse;
-  border: 1px solid #B1B1B1;
-  padding-top: 5px;
-  padding-right: 10px;
-  padding-bottom: 5px;
-  padding-left: 10px;
-}
-:where(.wysiwyg, main) table th {
-  background-color: #dddddd;
-}
-:where(.wysiwyg, main) table caption {
-  text-align: left;
-  font-weight: bold;
-}
-:where(.wysiwyg, main) div {
-  margin-top: 2rem;
-}
-:where(.wysiwyg, main) > *:first-child {
-  margin-top: 0;
-}
-:where(.wysiwyg, main) pre {
-  margin-top: 2rem;
-  overflow-x: auto;
-}
-:where(.wysiwyg, main) h2 {
-  font-size: 2.4rem;
-  margin-top: 2rem;
-}
-:where(.wysiwyg, main) blockquote {
-  background: #e0e0e0;
-  font-style: italic;
-  padding: 10px 12px;
-  margin-top: 2rem;
-}
-:where(.wysiwyg, main) blockquote > :first-child {
-  margin-top: 0;
 }
 
 @media screen and (max-width: 768px) {
@@ -245,62 +158,12 @@ main > :is(h1, h2) {
   width: fit-content;
   line-height: 1.5;
 }
-main > nav ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px 20px;
-  padding: 0;
-  list-style: none;
-}
-main > nav ~ section {
-  margin-top: 40px;
-}
 
 .h2 span,
 .title .title__h1 span,
 main > :is(h1, h2) {
   background: linear-gradient(transparent 60%, #ff6 60%);
   letter-spacing: 0.6rem;
-}
-
-.posts {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 50px;
-  margin-top: 40px;
-  padding: 0;
-  list-style: none;
-}
-@media screen and (max-width: 768px) {
-  .posts {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 30px;
-  }
-}
-.posts__date, .posts__title {
-  font-size: 1.6rem;
-}
-.posts > li > a {
-  display: block;
-  line-height: 1.5;
-  text-decoration: none;
-}
-.posts > li > a:is(:hover, :focus-visible) .posts__title {
-  text-decoration: underline;
-}
-.posts__thumb, .posts__date, .posts__title {
-  display: block;
-}
-.posts__thumb img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-.posts__date {
-  margin-top: 10px;
-}
-.posts__title {
-  margin-top: 5px;
 }
 
 .code {
@@ -337,4 +200,156 @@ main {
 main > h1 {
   font-size: 2.4rem;
   font-weight: bold;
+}
+
+.wysiwyg {
+  margin-top: 50px;
+}
+.wysiwyg ul {
+  padding-left: 20px;
+  list-style: disc;
+  margin-top: 2rem;
+}
+.wysiwyg ul ul {
+  margin-top: 0rem;
+}
+.wysiwyg .gallery ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px;
+  padding-left: 0;
+  list-style: none;
+}
+@media screen and (max-width: 768px) {
+  .wysiwyg .gallery ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    font-size: 1.5rem;
+  }
+}
+.wysiwyg .gallery ul img {
+  width: 100%;
+  vertical-align: top;
+}
+.wysiwyg ol {
+  padding-left: 50px;
+  list-style: decimal;
+  margin-top: 2rem;
+}
+.wysiwyg p {
+  margin-top: 2rem;
+}
+.wysiwyg p img {
+  max-width: 100%;
+  height: auto;
+}
+.wysiwyg a {
+  text-decoration: underline;
+}
+.wysiwyg table {
+  border-collapse: collapse;
+  border: 1px solid #cccccc;
+  margin-top: 2rem;
+}
+.wysiwyg table th, .wysiwyg table td {
+  border-collapse: collapse;
+  border: 1px solid #B1B1B1;
+  padding-top: 5px;
+  padding-right: 10px;
+  padding-bottom: 5px;
+  padding-left: 10px;
+}
+.wysiwyg table th {
+  background-color: #dddddd;
+}
+.wysiwyg table caption {
+  text-align: left;
+  font-weight: bold;
+}
+.wysiwyg div {
+  margin-top: 2rem;
+}
+.wysiwyg > *:first-child {
+  margin-top: 0;
+}
+.wysiwyg pre {
+  margin-top: 2rem;
+  overflow-x: auto;
+}
+.wysiwyg h2 {
+  font-size: 2.4rem;
+  margin-top: 2rem;
+}
+.wysiwyg blockquote {
+  background: #e0e0e0;
+  font-style: italic;
+  padding: 10px 12px;
+  margin-top: 2rem;
+}
+.wysiwyg blockquote > :first-child {
+  margin-top: 0;
+}
+
+.years-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  margin-top: 2rem;
+  padding: 0;
+  list-style: none;
+}
+.years-nav a {
+  text-decoration: underline;
+}
+
+.year-section {
+  margin-top: 40px;
+}
+.year-section > h2 {
+  font-size: 2.4rem;
+  margin-top: 2rem;
+}
+
+.posts-empty {
+  margin-top: 2rem;
+}
+
+.posts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 50px;
+  margin-top: 40px;
+  padding: 0;
+  list-style: none;
+}
+@media screen and (max-width: 768px) {
+  .posts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px;
+  }
+}
+.posts__date, .posts__title {
+  font-size: 1.5rem;
+}
+.posts > li > a {
+  display: block;
+  line-height: 1.5;
+  text-decoration: none;
+}
+.posts > li > a:is(:hover, :focus-visible) .posts__title {
+  text-decoration: underline;
+}
+.posts__thumb, .posts__date, .posts__title {
+  display: block;
+}
+.posts__thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.posts__date {
+  margin-top: 10px;
+}
+.posts__title {
+  margin-top: 5px;
 }

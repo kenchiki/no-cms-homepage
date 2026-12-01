@@ -107,23 +107,9 @@
   font-weight: bold;
 }
 
-main {
-  > :is(h1, h2) {
-    width: fit-content;
-    line-height: 1.5;
-  }
-
-  > nav ul {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px 20px;
-    padding: 0;
-    list-style: none;
-  }
-
-  > nav ~ section {
-    margin-top: 40px;
-  }
+main > :is(h1, h2) {
+  width: fit-content;
+  line-height: 1.5;
 }
 
 .h2 span,
@@ -131,52 +117,6 @@ main {
 main > :is(h1, h2) {
   background: linear-gradient(transparent 60%, #ff6 60%);
   letter-spacing: 0.6rem;
-}
-
-.posts {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 50px;
-  margin-top: 40px;
-  padding: 0;
-  list-style: none;
-
-  @include mixins.sp {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 30px;
-  }
-
-  &__date, &__title {
-    font-size: 1.6rem;
-  }
-
-  > li > a {
-    display: block;
-    line-height: 1.5;
-    text-decoration: none;
-
-    &:is(:hover, :focus-visible) .posts__title {
-      text-decoration: underline;
-    }
-  }
-
-  &__thumb, &__date, &__title {
-    display: block;
-  }
-
-  &__thumb img {
-    display: block;
-    width: 100%;
-    height: auto;
-  }
-
-  &__date {
-    margin-top: 10px;
-  }
-
-  &__title {
-    margin-top: 5px;
-  }
 }
 
 .code {

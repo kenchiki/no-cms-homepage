@@ -48,111 +48,12 @@ html {
   }
 }
 
-.wysiwyg {
-  margin-top: 50px;
-}
-
-:where(.wysiwyg, main) {
+main {
   font-size: 1.6rem;
   line-height: 3.5rem;
   overflow-wrap: anywhere;
 
   @include mixins.sp {
     font-size: 1.8rem;
-  }
-
-  ul {
-    padding-left: 20px;
-    list-style: disc;
-    margin-top: 2rem;
-    ul {
-      margin-top: 0rem;
-    }
-  }
-
-  .gallery ul {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 40px;
-    padding-left: 0;
-    list-style: none;
-
-    @include mixins.sp {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 30px;
-    }
-
-    img {
-      width: 100%;
-      vertical-align: top;
-    }
-  }
-
-  ol {
-    padding-left: 50px;
-    list-style: decimal;
-    margin-top: 2rem;
-  }
-  p {
-    margin-top: 2rem;
-    img {
-      max-width: 100%;
-      height: auto;
-    }
-  }
-
-  a {
-    text-decoration: underline;
-  }
-
-  table {
-    border-collapse: collapse;
-    border: 1px solid #cccccc;
-    margin-top: 2rem;
-    th, td {
-      border-collapse: collapse;
-      border: 1px solid #B1B1B1;
-      padding-top: 5px;
-      padding-right: 10px;
-      padding-bottom: 5px;
-      padding-left: 10px;
-    }
-
-    th {
-      background-color: #dddddd;
-    }
-
-    caption {
-      text-align: left;
-      font-weight: bold;
-    }
-  }
-  div {
-    margin-top: 2rem;
-  }
-
-  & > *:first-child {
-    margin-top: 0;
-  }
-
-  // プログラムコード
-  pre {
-    margin-top: 2rem;
-    overflow-x: auto;
-  }
-
-  h2 {
-    font-size: 2.4rem;
-    margin-top: 2rem;
-  }
-
-  blockquote {
-    background: #e0e0e0;
-    font-style: italic;
-    padding: 10px 12px;
-    margin-top: 2rem;
-    & > :first-child {
-      margin-top: 0;
-    }
   }
 }

@@ -29,10 +29,11 @@ export class ArchivePage extends Page {
     const years = [...byYear.keys()];
     const links = years.map((year) => `<li><a href="/archive.html#year-${year}">${year}年</a></li>`).join('\n');
     const groups = [...byYear].map(
-      ([year, group]) => `<section>\n<h2 id="year-${year}">${year}年</h2>\n${renderArticles(group)}\n</section>`,
+      ([year, group]) =>
+        `<section class="year-section">\n<h2 id="year-${year}">${year}年</h2>\n${renderArticles(group)}\n</section>`,
     );
     return {
-      yearNavigation: links ? `<nav aria-label="年別">\n<ul>\n${links}\n</ul>\n</nav>` : '',
+      yearNavigation: links ? `<nav class="years-nav" aria-label="年別">\n<ul>\n${links}\n</ul>\n</nav>` : '',
       articlesByYear: groups.length ? groups.join('\n') : renderArticles([]),
     };
   }
